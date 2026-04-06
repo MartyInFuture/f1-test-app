@@ -1,0 +1,63 @@
+<div class="comment-item-wrapper">
+  <div class="comment-item-header">
+    <div class="comment-item-avatar">
+      <mat-icon>account_circle</mat-icon>
+    </div>
+
+    <div class="comment-item-meta">
+      <span class="comment-item-author">
+        {{ (commentAuthor$ | async)?.username || 'Unknown User' }}
+      </span>
+      <div class="comment-item-date-wrapper">
+        <span class="comment-item-date">
+          {{ comment().createdAt | date: 'mediumDate' }} о
+          {{ comment().createdAt | date: 'shortTime' }}
+        </span>
+
+        @if (isEdited()) {
+          <span
+            class="comment-item-edited-label"
+            title="Last changes: {{ comment().updatedAt | date: 'medium' }}"
+          >
+            (edited)
+          </span>
+        }
+      </div>
+    </div>
+
+    @if (isOwner() && !isEditing()) {
+      <div class="comment-item-actions">
+        <button mat-icon-button color="primary" (click)="onEdit()" aria-label="Edit comment">
+          <mat-icon>edit</mat-icon>
+        </button>
+        <button mat-icon-button color="warn" (click)="onDelete()" aria-label="Delete comment">
+          <mat-icon>delete</mat-icon>
+        </button>
+      </div>
+    }
+  </div>
+
+  <div class="comment-item-body">
+    @if (!isEditing()) {
+      <p class="comment-item-message">{{ comment().message }}</p>
+    } @else {
+      <div class="comment-item-edit-mode">
+        <mat-form-field appearance="outline" class="comment-item-edit-field">
+          <textarea matInput [formControl]="editControl" rows="2"></textarea>
+        </mat-form-field>
+
+        <div class="comment-item-edit-actions">
+          <button mat-button (click)="onCancelEdit()">Cancel</button>
+          <button
+            mat-flat-button
+            color="primary"
+            [disabled]="editControl.invalid || editControl.value === comment().message"
+            (click)="onSaveEdit()"
+          >
+            Save
+          </button>
+        </div>
+      </div>
+    }
+  </div>
+</div>

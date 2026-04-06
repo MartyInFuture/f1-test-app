@@ -1,0 +1,10 @@
+@if (seasonDetails$ | async; as seasonDetails) {
+  <div class="season-details">
+    <img class="season-details-image" [src]="seasonDetails?.imageUrl" alt="Season Image" />
+    <div class="season-details-info">
+      <h2 class="season-details-title">{{ seasonDetails?.title }}</h2>
+      <p class="season-details-description">{{ seasonDetails?.description }}</p>
+    </div>
+  </div>
+  <app-comment-section [entityId]="entityId" [entityType]="entityType"></app-comment-section>
+}

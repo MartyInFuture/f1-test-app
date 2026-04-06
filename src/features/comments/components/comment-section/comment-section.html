@@ -1,0 +1,6 @@
+<div class="comment-section-wrapper">
+  @if (comments()) {
+    <app-comment-list [comments]="comments()"></app-comment-list>
+  }
+  <app-comment-form [entityId]="entityId()" [entityType]="entityType()"></app-comment-form>
+</div>

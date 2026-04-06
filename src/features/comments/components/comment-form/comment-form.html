@@ -1,0 +1,32 @@
+<form [formGroup]="commentForm" (ngSubmit)="onSubmit()" class="comment-form">
+  <div class="comment-form-avatar">
+    <mat-icon>account_circle</mat-icon>
+  </div>
+
+  <div class="comment-form-content">
+    <mat-form-field appearance="outline" class="comment-form-field">
+      <mat-label>Leave your comment...</mat-label>
+
+      <textarea
+        matInput
+        formControlName="message"
+        placeholder="What do you think about this season?"
+        rows="3"
+      ></textarea>
+      <mat-error appFormErrorMessage [form]="commentForm" [controlName]="'message'" />
+    </mat-form-field>
+
+    <div class="comment-form-actions">
+      <button
+        mat-flat-button
+        color="primary"
+        class="comment-form-submit"
+        type="submit"
+        [disabled]="commentForm.invalid"
+      >
+        <mat-icon>send</mat-icon>
+        Send
+      </button>
+    </div>
+  </div>
+</form>

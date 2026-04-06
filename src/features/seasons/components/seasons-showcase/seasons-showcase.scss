@@ -1,0 +1,23 @@
+.seasons-showcase {
+  &-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+  }
+  &-card {
+    width: calc(25% - (var(--space-md) * 3) / 4);
+
+    @media (max-width: 1200px) {
+      width: calc(50% - var(--space-md));
+    }
+    @media (max-width: 768px) {
+      width: 100%;
+    }
+
+    &-image {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+  }
+}

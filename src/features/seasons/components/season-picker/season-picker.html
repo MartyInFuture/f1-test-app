@@ -1,0 +1,29 @@
+@if (groupedSeasons$ | async; as groupedSeasons) {
+  <div class="season-picker-wrapper">
+    <div class="season-picker-content">
+      <h2 class="season-picker-title">Explore Eras</h2>
+
+      <div class="season-picker-timeline">
+        @for (group of groupedSeasons; track group.decade) {
+          <section class="season-picker-decade-section">
+            <h3 class="season-picker-decade-title">{{ group.decade }}s</h3>
+
+            <div class="season-picker-season-list">
+              @for (season of group.seasons; track season.season) {
+                <a
+                  mat-stroked-button
+                  color="primary"
+                  class="season-picker-season-item"
+                  [routerLink]="['/seasons', season.season]"
+                  [queryParams]="{ wikiPostName: season.wikiPostName }"
+                >
+                  {{ season.season }}
+                </a>
+              }
+            </div>
+          </section>
+        }
+      </div>
+    </div>
+  </div>
+}

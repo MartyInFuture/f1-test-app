@@ -1,0 +1,43 @@
+.comment-form {
+  display: flex;
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+
+  &-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: var(--mat-sys-surface-variant);
+    color: var(--mat-sys-on-surface-variant);
+    border-radius: 50%;
+
+    mat-icon {
+      font-size: 24px;
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &-content {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  &-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: var(--space-sm);
+  }
+
+  &-submit {
+    border-radius: var(--radius-xl);
+    padding: 0 var(--space-mdx);
+
+    mat-icon {
+      margin-right: var(--space-xs);
+    }
+  }
+}

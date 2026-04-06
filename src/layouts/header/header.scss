@@ -1,0 +1,67 @@
+.header {
+  &-wrapper {
+    display: flex;
+    justify-content: center;
+    box-shadow: var(--shadow-soft);
+  }
+
+  &-content {
+    max-width: 1240px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: var(--space-sm) var(--space-md);
+    justify-content: space-between;
+  }
+
+  &-left-wrapper {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+  }
+
+  &-logo {
+    &-image {
+      height: 32px;
+    }
+
+    &-text {
+      font-size: 20px;
+      font-weight: 600;
+    }
+  }
+
+  &-account-menu {
+    &-trigger {
+      height: 40px;
+      width: 40px;
+      border-radius: 50%;
+      background-color: var(--mat-sys-surface-container-high);
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      &:hover {
+        background-color: var(--mat-sys-surface-container-low);
+      }
+    }
+    &-content {
+      display: flex;
+      flex-direction: column;
+      padding: var(--space-sm);
+      gap: var(--space-xs);
+      &-username {
+        font-size: 14px;
+        font-weight: 600;
+      }
+      &-email {
+        font-size: 12px;
+        font-weight: 400;
+      }
+    }
+    &-logout {
+      color: var(--mat-sys-error);
+    }
+    &-reset {
+      color: var(--mat-sys-error);
+    }
+  }
+}

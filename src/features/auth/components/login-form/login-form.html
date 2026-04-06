@@ -1,0 +1,15 @@
+<form [formGroup]="loginForm" class="login-form" (ngSubmit)="onSubmit()">
+  <mat-form-field class="login-form-field">
+    <mat-label>Email</mat-label>
+    <input matInput formControlName="email" type="email" placeholder="f1-fan@example.com" />
+  </mat-form-field>
+
+  <mat-form-field class="login-form-field">
+    <mat-label>Password</mat-label>
+    <input matInput formControlName="password" type="password" />
+  </mat-form-field>
+
+  <button mat-flat-button class="login-form-submit" type="submit" [disabled]="loginForm.invalid">
+    Login
+  </button>
+</form>

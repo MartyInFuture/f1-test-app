@@ -1,0 +1,28 @@
+<app-page-layout>
+  <div class="home-page-container">
+    <section class="home-page-hero-wrapper">
+      <div class="home-page-hero-overlay">
+        <h1 class="home-page-hero-title">F1 Museum</h1>
+        <p class="home-page-hero-subtitle">
+          Explore a collection of iconic Formula 1 seasons and share your thoughts.
+        </p>
+        <button
+          mat-flat-button
+          color="primary"
+          class="home-page-hero-link"
+          [routerLink]="['/seasons']"
+        >
+          Explore Seasons
+        </button>
+      </div>
+    </section>
+
+    <section class="home-page-iconic-seasons-wrapper">
+      <h2 class="home-page-iconic-seasons-section-title">Iconic F1 Seasons</h2>
+      <p class="home-page-iconic-seasons-section-subtitle">
+        Dive into the epic battles of the past
+      </p>
+      <app-seasons-showcase />
+    </section>
+  </div>
+</app-page-layout>

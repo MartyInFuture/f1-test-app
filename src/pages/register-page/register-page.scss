@@ -1,0 +1,39 @@
+.register-page {
+  &-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: var(--space-mdx);
+    margin-top: 20%;
+  }
+
+  &-card {
+    width: 100%;
+    max-width: 400px;
+    border-radius: var(--radius-mdx);
+    box-shadow: var(--shadow-soft);
+    padding: var(--space-md);
+  }
+
+  &-header {
+    margin-bottom: var(--space-md);
+  }
+
+  &-title {
+    font-size: 24px;
+    font-weight: 700;
+  }
+
+  &-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: var(--space-md);
+    gap: var(--space-xs);
+
+    &-text {
+      color: var(--mat-sys-on-surface-variant);
+      font-size: 14px;
+    }
+  }
+}

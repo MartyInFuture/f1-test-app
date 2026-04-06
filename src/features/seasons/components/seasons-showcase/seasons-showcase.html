@@ -1,0 +1,26 @@
+<div class="seasons-showcase-wrapper">
+  @for (season of iconicSeasons(); track season.season) {
+    <mat-card class="seasons-showcase-card">
+      <img
+        class="seasons-showcase-card-image"
+        mat-card-image
+        [src]="season.imageUrl"
+        [alt]="'F1 season ' + season.season"
+      />
+
+      <mat-card-header>
+        <mat-card-title>{{ season.season }}</mat-card-title>
+        <mat-card-subtitle>{{ season.subtitle }}</mat-card-subtitle>
+      </mat-card-header>
+
+      <mat-card-actions>
+        <a
+          mat-button
+          [routerLink]="['/seasons', season.season]"
+          [queryParams]="{ wikiPostName: season.wikiPostName }"
+          >View Season</a
+        >
+      </mat-card-actions>
+    </mat-card>
+  }
+</div>

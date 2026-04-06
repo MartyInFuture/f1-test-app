@@ -1,0 +1,67 @@
+.home-page {
+  &-hero {
+    &-wrapper {
+      width: 100%;
+      height: 60vh;
+
+      background-image: url('/assets/hero/f1_hero.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      margin: var(--space-lg) 0;
+    }
+    &-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.8) 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: var(--space-lg);
+    }
+    &-title {
+      font-size: 4rem;
+      line-height: 1.2;
+      font-weight: 800;
+      margin: 0;
+      text-transform: uppercase;
+      letter-spacing: var(--letter-spacing-md);
+      color: #ffffff;
+    }
+    &-subtitle {
+      font-size: 1.5rem;
+      max-width: 700px;
+      margin: var(--space-md) 0 var(--space-lg) 0;
+      line-height: 1.4;
+      font-weight: 300;
+      color: #ffffff;
+    }
+    &-link {
+      border-radius: var(--radius-xl);
+      padding: 0 var(--space-mdx);
+    }
+  }
+
+  &-iconic-seasons {
+    &-section-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin: 0;
+    }
+    &-section-subtitle {
+      font-size: 1.1rem;
+      margin: var(--space-sm) 0;
+      line-height: 1.4;
+      font-weight: 300;
+      color: var(--mat-sys-on-surface-variant);
+    }
+  }
+}

@@ -1,0 +1,34 @@
+<div class="header-wrapper">
+  <mat-toolbar color="primary" class="header-content">
+    <div class="header-left-wrapper">
+      <a routerLink="/" class="header-logo">
+        <img src="assets/images/F1-logo.png" alt="logo" class="header-logo-image" />
+      </a>
+
+      <a routerLink="/seasons" class="header-seasons-btn">Seasons</a>
+    </div>
+
+    @if (authService.currentUser(); as user) {
+      <button class="header-account-menu-trigger" [matMenuTriggerFor]="accountMenu">
+        <mat-icon>person</mat-icon>
+      </button>
+      <mat-menu position="before" #accountMenu="matMenu" class="header-account-menu">
+        <div class="header-account-menu-content">
+          <p class="header-account-menu-content-username">
+            {{ user.username }}
+          </p>
+          <p class="header-account-menu-content-email">
+            {{ user.email }}
+          </p>
+          <mat-divider />
+
+          <button class="header-account-menu-logout" (click)="authService.logout()">Logout</button>
+
+          <mat-divider />
+
+          <button class="header-account-menu-reset" (click)="onReset()">Reset all data</button>
+        </div>
+      </mat-menu>
+    }
+  </mat-toolbar>
+</div>

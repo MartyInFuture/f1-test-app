@@ -1,0 +1,18 @@
+<app-page-layout [isHeaderVisible]="false">
+  <div class="register-page-wrapper">
+    <mat-card class="register-page-card">
+      <mat-card-header class="register-page-header">
+        <mat-card-title class="register-page-title">Create an account</mat-card-title>
+      </mat-card-header>
+
+      <mat-card-content class="register-page-content">
+        <app-register-form></app-register-form>
+      </mat-card-content>
+
+      <mat-card-footer class="register-page-footer">
+        <span class="register-page-footer-text">Already have an account?</span>
+        <a mat-button class="register-page-footer-link" routerLink="/auth/login">Login</a>
+      </mat-card-footer>
+    </mat-card>
+  </div>
+</app-page-layout>
