@@ -12,7 +12,3 @@ The app is built using the latest Angular and Angular Material. I focused on kee
 - **Storage:** All data, including users, auth state, and comments, is persisted using `localStorage` as required.
 - **Clear Storage:** I understand that you are reviewing a bunch of other test tasks, so I decided to create a tag for the `localStorage` data stored by this application and add a "Reset all data" button to the profile menu. This way, you can reset it without losing all your other `localStorage` records.
 - **Responsive layout:** I also implemented a fully responsive layout, so the application looks good on all screen sizes.
-
-## Delivery
-
-As requested, the repository includes the full source code and a working build in the `dist/` folder.
